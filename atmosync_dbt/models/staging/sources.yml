@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: RAW
+    database: ATMOSYNC_DB
+    schema: RAW
+
+    tables:
+      - name: RAW_TELEMETRY
+        columns:
+          - name: CONTAINER_ID
+            tests:
+              - not_null
+
+          - name: EVENT_TIME
+            tests:
+              - not_null
+
+          - name: TEMPERATURE
+            tests:
+              - not_null
